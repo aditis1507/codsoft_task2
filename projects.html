@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background-color: #f6f8fa;
+      color: #2c3e50;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      background-color: #1c1c1c;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #f39c12;
+    }
+
+    .project-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .project {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .project:hover {
+      transform: scale(1.03);
+    }
+
+    .project h3 {
+      color: #1abc9c;
+      margin-bottom: 10px;
+    }
+
+    .project p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .project a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #2980b9;
+      text-decoration: none;
+    }
+
+    .project a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: #ecf0f1;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>My Projects</h1>
+    <p>Explore my work and development journey</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="resume.html">Resume</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="project-container">
+    <div class="project">
+      <h3>AI Career Guidance</h3>
+      <p>AI-based system that suggests career paths and forecasts salary using ML and NLP. Built with Python, Flask, and Scikit-learn.</p>
+      <a href="#">View Details</a>
+    </div>
+
+    <div class="project">
+      <h3>Fake Profile Detection</h3>
+      <p>A web app that uses ML and pattern recognition to detect fake/bot profiles on social media. Developed using Django and Python.</p>
+      <a href="#">GitHub Repo</a>
+    </div>
+
+    <div class="project">
+      <h3>Smart Reminder System</h3>
+      <p>IoT project using NodeMCU and OLED to remind daily tasks. Synced with Firebase and controlled via mobile app.</p>
+      <a href="#">Live Demo</a>
+    </div>
+
+    <div class="project">
+      <h3>Mental Health NGO Website</h3>
+      <p>Responsive and accessible web platform with blogs, helplines, and community sections. Focus on women’s mental health support.</p>
+      <a href="#">Visit Website</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Tanishq jain. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

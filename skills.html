@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: #f4f7fa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #34495e;
+      padding: 30px 0;
+      text-align: center;
+      color: #fff;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .skill-category {
+      margin-bottom: 40px;
+    }
+
+    .skill-category h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #3498db;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .skill {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      flex: 1 1 200px;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: #eaf4fb;
+      transform: translateY(-5px);
+    }
+
+    .skill i {
+      color: #3498db;
+      margin-right: 10px;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: #bdc3c7;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    nav {
+      background: #2980b9;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #f1c40f;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Skills</h1>
+    <p>A showcase of my technical and soft skills</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="resume.html">Resume</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <div class="skill-category">
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill"><i class="fas fa-code"></i> HTML5 / CSS3 / JavaScript</div>
+        <div class="skill"><i class="fas fa-database"></i> MySQL / SQLite / Firebase</div>
+        <div class="skill"><i class="fab fa-python"></i> Python / Flask / Django</div>
+        <div class="skill"><i class="fas fa-brain"></i> Machine Learning (scikit-learn)</div>
+        <div class="skill"><i class="fas fa-mobile-alt"></i> Android (Java / XML)</div>
+        <div class="skill"><i class="fas fa-desktop"></i> Responsive Web Design</div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h2>Soft Skills</h2>
+      <div class="skills-list">
+        <div class="skill"><i class="fas fa-users"></i> Team Collaboration</div>
+        <div class="skill"><i class="fas fa-comments"></i> Communication</div>
+        <div class="skill"><i class="fas fa-lightbulb"></i> Problem Solving</div>
+        <div class="skill"><i class="fas fa-clock"></i> Time Management</div>
+      </div>
+    </div>
+
+    <div class="skill-category">
+      <h2>Tools & Platforms</h2>
+      <div class="skills-list">
+        <div class="skill"><i class="fab fa-github"></i> Git / GitHub</div>
+        <div class="skill"><i class="fas fa-terminal"></i> VS Code / Anaconda</div>
+        <div class="skill"><i class="fab fa-figma"></i> Figma / Canva</div>
+        <div class="skill"><i class="fas fa-server"></i> Firebase / Realtime DB</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Tanishq jain. All rights reserved.</p>
+  </footer>
+</body>
+</html>
